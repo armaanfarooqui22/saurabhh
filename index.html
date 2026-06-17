@@ -1,0 +1,1808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tikvah Ark Productions | Film & Content Production Company Mumbai</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Tikvah Ark Productions is a premium Mumbai-based film and content production company specializing in compelling cinematic storytelling for brands, businesses, CSR, documentaries, and ad campaigns.">
+  <meta name="keywords" content="film production company mumbai, corporate video mumbai, documentary filmmaking india, ad film makers mumbai, industrial videos india, social media content production, post production girgaon">
+  <meta name="author" content="Tikvah Ark Productions">
+  <link rel="canonical" href="https://tikvahark.com">
+
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tikvahark.com">
+  <meta property="og:title" content="Tikvah Ark Productions | Cinematic Stories. Strategic Impact.">
+  <meta property="og:description" content="Mumbai-based film & content production specializing in documentaries, commercials, corporate videos, and motion graphics. End-to-end cinematic storytelling.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://tikvahark.com">
+  <meta property="twitter:title" content="Tikvah Ark Productions | Cinematic Stories. Strategic Impact.">
+  <meta property="twitter:description" content="Mumbai-based film & content production company. Concept to screen delivery.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cinematicNavy: '#030812',
+            cinematicNavyLight: '#071124',
+            cinematicNavyDark: '#02050B',
+            gold: {
+              DEFAULT: '#c9a227',
+              light: '#f3d674',
+              dark: '#977615',
+            }
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'serif'],
+            montserrat: ['Montserrat', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS (Animate on Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --color-bg-primary: #030812;
+  --color-bg-secondary: #071124;
+  --color-bg-tertiary: #0b1a36;
+  --color-gold: #c9a227;
+  --color-gold-light: #f3d674;
+  --color-gold-dark: #977615;
+  --color-gold-glow: rgba(201, 162, 39, 0.3);
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a0aec0;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Offset for sticky navbar */
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Headings font */
+h1, h2, h3, h4, h5, h6, .font-cinzel {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.05em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-tertiary);
+  border-radius: 4px;
+  border: 1px solid rgba(201, 162, 39, 0.1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-dark);
+}
+
+/* Custom Gradients */
+.gold-text-gradient {
+  background: linear-gradient(135deg, var(--color-gold-light) 0%, var(--color-gold) 50%, var(--color-gold-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-bg-gradient {
+  background: linear-gradient(135deg, var(--color-gold-light) 0%, var(--color-gold) 50%, var(--color-gold-dark) 100%);
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, var(--color-gold-dark), var(--color-gold-light), var(--color-gold-dark)) 1;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(7, 17, 36, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-nav {
+  background: rgba(3, 8, 18, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(201, 162, 39, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.glass-nav.nav-scrolled {
+  background: rgba(2, 5, 11, 0.95);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+  border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+}
+
+/* Service Card Glow & Hover Effects */
+.service-card {
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  background: linear-gradient(145deg, rgba(7, 17, 36, 0.8) 0%, rgba(3, 8, 18, 0.9) 100%);
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(800px circle at var(--mouse-x, 0) var(--mouse-y, 0), rgba(201, 162, 39, 0.08), transparent 40%);
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(201, 162, 39, 0.5);
+  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.8), 0 0 20px 0 var(--color-gold-glow);
+}
+
+/* Button Animations & Effects */
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  z-index: 1;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, var(--color-gold-light) 0%, var(--color-gold) 50%, var(--color-gold-dark) 100%);
+  color: #030812;
+  font-weight: 600;
+  box-shadow: 0 4px 14px 0 rgba(201, 162, 39, 0.3);
+}
+
+.btn-gold::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px 0 rgba(201, 162, 39, 0.5), 0 0 12px 2px rgba(255, 255, 255, 0.1);
+}
+
+.btn-gold:hover::after {
+  opacity: 0.2;
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+.btn-gold-outline {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  z-index: 1;
+  border-radius: 9999px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  font-weight: 600;
+  background: transparent;
+}
+
+.btn-gold-outline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--color-gold-light) 0%, var(--color-gold) 50%, var(--color-gold-dark) 100%);
+  z-index: -1;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-in-out;
+}
+
+.btn-gold-outline:hover {
+  transform: translateY(-2px);
+  color: #030812;
+  border-color: transparent;
+  box-shadow: 0 6px 20px 0 rgba(201, 162, 39, 0.4);
+}
+
+.btn-gold-outline:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.btn-gold-outline:active {
+  transform: translateY(0);
+}
+
+/* Floating WhatsApp pulse animation */
+.whatsapp-pulse {
+  box-shadow: 0 0 0 0 rgba(201, 162, 39, 0.7);
+  animation: pulse-gold 2s infinite;
+}
+
+@keyframes pulse-gold {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(201, 162, 39, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 15px rgba(201, 162, 39, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(201, 162, 39, 0);
+  }
+}
+
+/* Portfolio / Image Overlay Cards */
+.portfolio-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  aspect-ratio: 16 / 10;
+}
+
+.portfolio-card img {
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(3, 8, 18, 0.95) 0%, rgba(3, 8, 18, 0.4) 60%, rgba(3, 8, 18, 0.1) 100%);
+  opacity: 0.8;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.08);
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 1;
+  background: linear-gradient(to top, rgba(3, 8, 18, 0.98) 0%, rgba(3, 8, 18, 0.6) 60%, rgba(3, 8, 18, 0.2) 100%);
+  border-top: 2px solid var(--color-gold);
+}
+
+/* Video Section Overlay */
+.hero-overlay {
+  background: radial-gradient(circle, transparent 20%, var(--color-bg-primary) 95%),
+              linear-gradient(to bottom, rgba(3, 8, 18, 0.5) 0%, var(--color-bg-primary) 100%);
+}
+
+/* Section Dividers with Gold Diamond */
+.section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4rem 0;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to var(--direction, right), rgba(201, 162, 39, 0), rgba(201, 162, 39, 0.4));
+}
+
+.section-divider::before {
+  --direction: right;
+  margin-right: 1.5rem;
+}
+
+.section-divider::after {
+  --direction: left;
+  margin-left: 1.5rem;
+}
+
+.section-divider-diamond {
+  width: 10px;
+  height: 10px;
+  background: var(--color-gold);
+  transform: rotate(45deg);
+  box-shadow: 0 0 10px var(--color-gold);
+}
+
+/* Inputs styling */
+.form-input {
+  background: rgba(7, 17, 36, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 2px var(--color-gold-glow);
+  background: rgba(11, 26, 54, 0.8);
+}
+
+/* Toast Message */
+.toast-success {
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.toast-success.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Navigation active class */
+.nav-link {
+  position: relative;
+  color: var(--color-text-secondary);
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link.active {
+  color: var(--color-gold);
+}
+
+.nav-link.active::after {
+  width: 100%;
+  background: var(--color-gold);
+}
+
+/* AOS animations custom tweaks */
+[data-aos] {
+  pointer-events: none;
+}
+[data-aos].aos-animate {
+  pointer-events: auto;
+}
+
+</style>
+</head>
+<body class="bg-cinematicNavy text-white font-montserrat">
+
+  <!-- 1. NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center space-x-3 group" aria-label="Tikvah Ark Productions Home">
+          <!-- LOGO PLACEHOLDER (Change to <img> when ready) -->
+          <div class="flex items-center space-x-2 border border-dashed border-gold px-3 py-1.5 rounded bg-gold/5 text-[10px] tracking-widest font-cinzel text-gold transition-colors duration-300 group-hover:border-gold-light group-hover:bg-gold/10">
+            <i class="fa-solid fa-film text-xs animate-pulse"></i>
+            <span>[LOGO PLACEHOLDER]</span>
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-cinzel text-lg font-bold tracking-wider text-white group-hover:text-gold transition-colors duration-300 block leading-tight">TIKVAH ARK</span>
+            <span class="text-[9px] uppercase tracking-widest text-slate-400 block leading-none">PRODUCTIONS</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-8 text-sm font-medium">
+          <a href="#home" class="nav-link py-2">Home</a>
+          <a href="#about" class="nav-link py-2">About</a>
+          <a href="#services" class="nav-link py-2">Services</a>
+          <a href="#portfolio" class="nav-link py-2">Portfolio</a>
+          <a href="#contact" class="nav-link py-2">Contact</a>
+        </nav>
+
+        <!-- CTA & Mobile Toggle -->
+        <div class="flex items-center space-x-4">
+          <a href="https://wa.me/919987525260" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center px-5 py-2 text-xs uppercase tracking-wider btn-gold transition-all duration-300 space-x-2">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>WhatsApp Us</span>
+          </a>
+
+          <!-- Hamburger Button -->
+          <button id="mobile-menu-btn" class="md:hidden flex flex-col justify-center items-center w-10 h-10 border border-slate-700/50 rounded-lg bg-cinematicNavyLight text-white hover:text-gold focus:outline-none" aria-expanded="false" aria-label="Toggle mobile menu">
+            <span class="w-5 h-0.5 bg-current transition-all duration-300 ease-in-out mb-1.5 rounded-full"></span>
+            <span class="w-5 h-0.5 bg-current transition-all duration-300 ease-in-out mb-1.5 rounded-full"></span>
+            <span class="w-5 h-0.5 bg-current transition-all duration-300 ease-in-out rounded-full"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="fixed top-20 right-0 w-64 h-[calc(100vh-80px)] bg-cinematicNavyDark/95 border-l border-slate-800/80 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden z-40 backdrop-blur-lg flex flex-col justify-between py-8 px-6">
+      <nav class="flex flex-col space-y-6 text-base font-medium">
+        <a href="#home" class="mobile-nav-link text-slate-300 hover:text-gold transition-colors duration-300 border-b border-slate-800/50 pb-2">Home</a>
+        <a href="#about" class="mobile-nav-link text-slate-300 hover:text-gold transition-colors duration-300 border-b border-slate-800/50 pb-2">About</a>
+        <a href="#services" class="mobile-nav-link text-slate-300 hover:text-gold transition-colors duration-300 border-b border-slate-800/50 pb-2">Services</a>
+        <a href="#portfolio" class="mobile-nav-link text-slate-300 hover:text-gold transition-colors duration-300 border-b border-slate-800/50 pb-2">Portfolio</a>
+        <a href="#contact" class="mobile-nav-link text-slate-300 hover:text-gold transition-colors duration-300 border-b border-slate-800/50 pb-2">Contact</a>
+      </nav>
+      
+      <div class="space-y-4">
+        <a href="https://wa.me/919987525260" target="_blank" rel="noopener" class="w-full justify-center flex items-center py-3 px-4 btn-gold text-xs uppercase tracking-widest space-x-2">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Get WhatsApp Quote</span>
+        </a>
+        <p class="text-[10px] text-center text-slate-500 font-medium">Mumbai, Maharashtra, India</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <!-- Cinematic Video/Image Background Placeholder -->
+    <div class="absolute inset-0 z-0">
+      <!-- REPLACE URL BELOW WITH REAL HERO VIDEO/IMAGE -->
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1920" alt="Cinematic Movie Slate Tikvah Ark Productions" class="w-full h-full object-cover">
+      <!-- Dark overlay for legibility -->
+      <div class="absolute inset-0 hero-overlay"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-5xl mx-auto px-4 text-center mt-8">
+      <span class="inline-block px-3 py-1 mb-6 border border-gold/30 rounded-full bg-gold/10 text-xs font-semibold tracking-[0.2em] text-gold uppercase animate-pulse" data-aos="fade-down">
+        Premium Film Production House
+      </span>
+      
+      <h1 class="font-cinzel text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-wider text-white mb-6 uppercase leading-none" data-aos="fade-up" data-aos-delay="200">
+        Tikvah Ark<br class="hidden sm:block"> <span class="gold-text-gradient">Productions</span>
+      </h1>
+      
+      <p class="font-cinzel text-lg sm:text-2xl md:text-3xl text-slate-200 tracking-wide font-light mb-4" data-aos="fade-up" data-aos-delay="400">
+        Cinematic Stories. Strategic Impact.
+      </p>
+      
+      <p class="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-slate-400 font-light mb-10 leading-relaxed" data-aos="fade-up" data-aos-delay="600">
+        Mumbai-based film & content production for brands, businesses, institutions, and organizations across India. We turn visions into powerful screens.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 px-4" data-aos="fade-up" data-aos-delay="800">
+        <a href="#services" class="w-full sm:w-auto px-8 py-4 text-sm tracking-widest btn-gold uppercase">
+          Explore Our Services
+        </a>
+        <a href="https://wa.me/919987525260" target="_blank" rel="noopener" class="w-full sm:w-auto px-8 py-4 text-sm tracking-widest btn-gold-outline uppercase flex items-center justify-center space-x-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Consult on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center cursor-pointer opacity-70 hover:opacity-100 transition-opacity duration-300">
+      <a href="#about" aria-label="Scroll to about section" class="flex flex-col items-center">
+        <span class="text-[10px] tracking-widest uppercase text-slate-400 font-medium mb-2">Scroll Down</span>
+        <i class="fa-solid fa-chevron-down text-gold animate-bounce text-sm"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="section-divider">
+      <div class="section-divider-diamond"></div>
+    </div>
+  </div>
+
+  <!-- 3. ABOUT SECTION -->
+  <section id="about" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Text & Heading Column -->
+      <div class="lg:col-span-7" data-aos="fade-right">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold block mb-3">Who We Are</span>
+        <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-white mb-6 uppercase">
+          About The Studio
+        </h2>
+        <div class="h-1 w-20 bg-gold mb-8 rounded"></div>
+        
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed font-light mb-6">
+          Tikvah Ark Productions is a Mumbai-based film and content production company specializing in compelling visual stories for brands, businesses, institutions, and organizations — combining cinematic storytelling, strategic communication, and high-quality production.
+        </p>
+        <p class="text-slate-400 leading-relaxed font-light mb-8">
+          We provide end-to-end production including concept development, scripting, filming, editing, motion graphics, and final delivery across platforms. Our dedicated creative crew works with advanced setups to deliver high-end visuals that resonate with global audiences.
+        </p>
+
+        <!-- Highlights Row -->
+        <div class="grid grid-cols-2 gap-6 pt-4 border-t border-slate-800">
+          <div class="flex items-start space-x-3">
+            <span class="text-gold mt-1"><i class="fa-solid fa-check-double"></i></span>
+            <div>
+              <h4 class="text-sm font-semibold text-white">Full-Scale Studio</h4>
+              <p class="text-xs text-slate-500 mt-0.5">End-to-End Execution</p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-3">
+            <span class="text-gold mt-1"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <h4 class="text-sm font-semibold text-white">Mumbai Headquartered</h4>
+              <p class="text-xs text-slate-500 mt-0.5">Pan-India Operations</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats / Highlights Column -->
+      <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6" data-aos="fade-left">
+        <!-- Box 1 -->
+        <div class="glass-panel p-6 rounded-xl border border-slate-800/80 hover:border-gold/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center text-gold mb-5">
+            <i class="fa-solid fa-video text-xl"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">End-to-End</h3>
+          <p class="text-xs text-slate-400 leading-relaxed font-light">
+            We handle everything from initial concepts and research to camera crew, advanced editing, and master exports.
+          </p>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="glass-panel p-6 rounded-xl border border-slate-800/80 hover:border-gold/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center text-gold mb-5">
+            <i class="fa-solid fa-film text-xl"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Docu to Ads</h3>
+          <p class="text-xs text-slate-400 leading-relaxed font-light">
+            Whether it is an immersive heritage documentary or a punchy 30-sec digital commercial, we adjust style perfectly.
+          </p>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="glass-panel p-6 rounded-xl border border-slate-800/80 hover:border-gold/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center text-gold mb-5">
+            <i class="fa-solid fa-map-location-dot text-xl"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Pan-India</h3>
+          <p class="text-xs text-slate-400 leading-relaxed font-light">
+            From remote rural shoots for CSR projects to premium high-rise corporate towers, our cameras travel everywhere.
+          </p>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="glass-panel p-6 rounded-xl border border-slate-800/80 hover:border-gold/30 transition-all duration-300">
+          <div class="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center text-gold mb-5">
+            <i class="fa-solid fa-sliders text-xl"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Premium Post</h3>
+          <p class="text-xs text-slate-400 leading-relaxed font-light">
+            Colorists, sound designers, and motion designers work collaboratively to give your files that cinematic glow.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="section-divider">
+      <div class="section-divider-diamond"></div>
+    </div>
+  </div>
+
+  <!-- 4. SERVICES SECTION -->
+  <section id="services" class="py-16 md:py-24 bg-cinematicNavyDark/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Heading -->
+      <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">Our Expertise</span>
+        <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-white mt-3 mb-6 uppercase">
+          Production Services
+        </h2>
+        <div class="h-1 w-20 bg-gold mx-auto mb-6 rounded"></div>
+        <p class="text-sm sm:text-base text-slate-400 font-light leading-relaxed">
+          From full-length documentaries to short vertical stories, we combine state-of-the-art camera techniques with strategic communication to craft films with measurable impact.
+        </p>
+      </div>
+
+      <!-- Services Grid (13 Services) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Service 1: Documentary Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <!-- Background Category Placeholder Image (Clearly marked for swap) -->
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800" alt="Documentary Film Production" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Films</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-camera-retro"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Documentary Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Research-driven films capturing real stories, heritage, culture, social impact, sustainability, and tourism.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Government, NGOs, CSR, Tourism</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Documentary%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Corporate Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800" alt="Corporate Film Production" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Corporate</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-briefcase"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Corporate Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Showcase company vision, achievements, culture, leadership, facilities, and product portfolios.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Businesses, Startups, Enterprises</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Corporate%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Ad Films / Commercials -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?q=80&w=800" alt="Ad Film Production" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Ad Campaign</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-rectangle-ad"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Ad Films / Commercials</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Creative ads designed for TV, digital distribution, social media campaigns, and product launches.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Brands, Marketing Agencies, Startups</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Ad%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4: Industrial Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800" alt="Industrial Film Production" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Industrial</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-industry"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Industrial Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Detailing manufacturing processes, plant operations, facility safety guidelines, tech, and production capacities.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Factories, Engineers, Plants</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Industrial%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5: Vertical Films & Social Content -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800" alt="Vertical Film and Social Content" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Digital / Mobile</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-mobile-screen-button"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Vertical & Social Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Short-form, mobile-first cinematic content custom designed for Reels, TikTok, and YouTube Shorts algorithms.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Brands, Influencers, Agencies</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Vertical%20and%20Social%20Media%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6: CSR & Impact Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=800" alt="CSR and Social Impact Film" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Social Impact</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-handshake-angle"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">CSR & Impact Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Capturing community development initiatives, ecological sustainability, health, and local educational progress.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Corporates, NGOs, Foundations</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20CSR%20and%20Impact%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 7: Tourism & Heritage Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800" alt="Tourism and Heritage Film" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Tourism</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-map"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Tourism & Heritage Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Showcasing local cultural heritage, historic architecture, landmarks, natural beauty, and travel experiences.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Tourism Departments, Travel Agencies</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Tourism%20and%20Heritage%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 8: Event Coverage Films -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=800" alt="Event Coverage Video" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Events</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-microphone-lines"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Event Coverage Films</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Professional capture of corporate summits, product launches, exhibitions, festivals, and award nights.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Corporates, Organizers, Institutions</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Event%20Coverage%20Films%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 9: Training & Educational Videos -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800" alt="Training and Educational Video" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Educational</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-graduation-cap"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Training & Edu Videos</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              High-retention training modules, onboarding videos, e-learning courses, and corporate compliance tutorials.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Corporates, Academies, Schools</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Training%20and%20Educational%20Videos%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 10: Motion Graphics & Animation -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800" alt="Motion Graphics Animation" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Graphics</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-cubes"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Motion Graphics & 2D</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Dynamic 2D explainer animations, product rendering overlays, and kinetic titles for software and branding.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Tech, FinTech, Startups, Finance</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Motion%20Graphics%20and%20Animation%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 11: Music Videos -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800" alt="Music Video Production" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Creative</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-music"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Music Videos</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Artistic, concept-driven music videos custom designed to reflect the rhythm and visual identity of the artist.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Musicians, Labels, Artists</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Music%20Videos%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 12: Photography Services -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800" alt="Professional Photography Services" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Stills</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-camera"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Photography Services</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Corporate portraits, event journalism, manufacturing machinery, products, and architecture photography.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Businesses, Real Estate, Brands</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Photography%20Services%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 13: Post-Production Services -->
+        <div class="service-card rounded-2xl p-6 flex flex-col justify-between md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="h-44 w-full rounded-xl overflow-hidden mb-6 relative">
+              <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=800" alt="Video Editing Post Production Suite" class="w-full h-full object-cover opacity-65">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-full border border-slate-700/50 text-[10px] text-slate-300 font-semibold tracking-wider">Editing Suite</div>
+            </div>
+            
+            <div class="flex items-center space-x-3 mb-4">
+              <span class="text-gold text-2xl"><i class="fa-solid fa-sliders"></i></span>
+              <h3 class="text-lg font-bold text-white tracking-wide uppercase">Post-Production</h3>
+            </div>
+            
+            <p class="text-xs text-slate-400 font-light leading-relaxed mb-6">
+              Complete processing: cinematic video editing, color grading (LUT mapping), spatial sound design, subtitles, and VFX.
+            </p>
+          </div>
+
+          <div>
+            <div class="border-t border-slate-800/80 pt-4 mb-4">
+              <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Ideal For:</span>
+              <span class="inline-block px-2.5 py-1 text-[10px] font-semibold text-gold/90 bg-gold/5 border border-gold/20 rounded-full">Houses, Agencies, Directors, Creators</span>
+            </div>
+            <div class="flex items-center justify-between mt-6">
+              <span class="text-xs text-slate-500 font-medium">Contact for Pricing</span>
+              <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20I'm%20interested%20in%20your%20Post-Production%20Services%20service." target="_blank" rel="noopener" class="text-xs px-4 py-2 btn-gold-outline uppercase tracking-wider">Get Quote</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Toggle button for mobile scroll-fatigue prevention -->
+      <div class="text-center mt-12 md:hidden">
+        <button id="toggle-services-btn" class="w-full sm:w-auto px-6 py-3.5 btn-gold-outline text-xs uppercase tracking-wider font-semibold">
+          Show All Services
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="section-divider">
+      <div class="section-divider-diamond"></div>
+    </div>
+  </div>
+
+  <!-- 5. PORTFOLIO / SHOWREEL SECTION -->
+  <section id="portfolio" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Heading -->
+    <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+      <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">Our Works</span>
+      <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-white mt-3 mb-6 uppercase">
+        Portfolio & Showreels
+      </h2>
+      <div class="h-1 w-20 bg-gold mx-auto mb-6 rounded"></div>
+      <p class="text-sm sm:text-base text-slate-400 font-light">
+        A preview of our recent work across genres. Click filters to browse segments. (Hover for details).
+      </p>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-8">
+        <button class="portfolio-filter-btn px-5 py-2 text-xs font-semibold uppercase tracking-wider border border-slate-800 rounded-full text-slate-400 hover:text-white transition-all duration-300 active-filter" data-filter="all">All</button>
+        <button class="portfolio-filter-btn px-5 py-2 text-xs font-semibold uppercase tracking-wider border border-slate-800 rounded-full text-slate-400 hover:text-white transition-all duration-300" data-filter="films">Films / Docu</button>
+        <button class="portfolio-filter-btn px-5 py-2 text-xs font-semibold uppercase tracking-wider border border-slate-800 rounded-full text-slate-400 hover:text-white transition-all duration-300" data-filter="corporate">Corporate</button>
+        <button class="portfolio-filter-btn px-5 py-2 text-xs font-semibold uppercase tracking-wider border border-slate-800 rounded-full text-slate-400 hover:text-white transition-all duration-300" data-filter="digital">Digital & Social</button>
+        <button class="portfolio-filter-btn px-5 py-2 text-xs font-semibold uppercase tracking-wider border border-slate-800 rounded-full text-slate-400 hover:text-white transition-all duration-300" data-filter="production">Production & Post</button>
+      </div>
+    </div>
+
+    <!-- Portfolio Grid -->
+    <!-- REPLACE IMAGES IN EACH BOX BELOW TO CUSTOMIZE PORTFOLIO -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Card 1: Documentary -->
+      <div class="portfolio-item portfolio-card" data-category="films" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800" alt="Documentary Film Shoot">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Documentary Film</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Heritage Storytelling</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Capturing legacy and community impacts in remote areas.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Documentary%20portfolio." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2: Corporate Shoot -->
+      <div class="portfolio-item portfolio-card" data-category="corporate" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800" alt="Corporate Interview Shoot">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Corporate Shoot</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Corporate Profile</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Interviews with corporate leaders and executive summaries.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Corporate%20Films%20portfolio." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3: Drone Cinematography -->
+      <div class="portfolio-item portfolio-card" data-category="production" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?q=80&w=800" alt="Drone Aerial Cinematography">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Drone Cinematography</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Aerial Geography Showcase</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">High-resolution drone visuals for real estate and tourism.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Drone%20Cinematography%20services." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 4: Camera Crew on Location -->
+      <div class="portfolio-item portfolio-card" data-category="production" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800" alt="Camera Crew Filming on Set">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Camera Crew on Location</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Commercial Ad Setup</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Behind-the-scenes scale of our professional production setup.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Production%20Capabilites." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 5: Editing Suite -->
+      <div class="portfolio-item portfolio-card" data-category="production" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1622737133809-d95047b9e673?q=80&w=800" alt="Video Editing workstation">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Editing Suite</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Post-Production Flow</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Color correction and sound design on professional monitors.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Post-Production%20work." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 6: Event Coverage -->
+      <div class="portfolio-item portfolio-card" data-category="corporate" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=800" alt="Event Conference Stage">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Event Coverage</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Annual General Summit</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Live multi-camera setup covering global leaders.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Event%20Coverage%20portfolio." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 7: Tourism Film -->
+      <div class="portfolio-item portfolio-card" data-category="films" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800" alt="Tourism Beach Landscape">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Tourism Film</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Coastal Culture Film</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Capturing beaches and local historical forts in high frame rates.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Tourism%20Films." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 8: Social Media Content -->
+      <div class="portfolio-item portfolio-card" data-category="digital" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1530893609608-32a9af3aa95c?q=80&w=800" alt="Social Media Content Creation">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Social Media Content</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">Premium Mobile Reels</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Fast-paced, colorful vertical cuts for digital marketing campaigns.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Social%20Media%20portfolio." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 9: Motion Graphics -->
+      <div class="portfolio-item portfolio-card" data-category="digital" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800" alt="Abstract Motion Graphics Concept">
+        <div class="portfolio-overlay">
+          <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Motion Graphics</span>
+          <h3 class="text-base font-bold text-white uppercase tracking-wide mb-2">3D Tech Explainer</h3>
+          <p class="text-xs text-slate-300 font-light mb-4">Custom vectors and kinetic charts tracking cloud servers.</p>
+          <a href="https://wa.me/919987525260?text=Hi%20Tikvah%20Ark%20Productions%2C%20tell%20me%20more%20about%20your%20Motion%20Graphics%20portfolio." target="_blank" rel="noopener" class="text-[10px] font-bold text-white hover:text-gold uppercase tracking-wider flex items-center space-x-1">
+            <span>Inquire Work</span>
+            <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="section-divider">
+      <div class="section-divider-diamond"></div>
+    </div>
+  </div>
+
+  <!-- 6. WHY CHOOSE US SECTION -->
+  <section class="py-16 md:py-24 bg-cinematicNavyLight/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Side Header -->
+        <div class="lg:col-span-5" data-aos="fade-right">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">Our Philosophy</span>
+          <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-white mt-3 mb-6 uppercase">
+            Why Partner With Us?
+          </h2>
+          <div class="h-1 w-20 bg-gold mb-8 rounded"></div>
+          <p class="text-sm sm:text-base text-slate-400 font-light leading-relaxed">
+            We don't just point lenses and press record. We research your goals, target demographics, and organizational history to create content that serves a precise brand purpose.
+          </p>
+        </div>
+
+        <!-- Right Side Points Grid -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-8" data-aos="fade-left">
+          <!-- Point 1 -->
+          <div class="flex space-x-4">
+            <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-brain"></i></span>
+            <div>
+              <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Cinematic Storytelling</h3>
+              <p class="text-xs text-slate-400 leading-relaxed font-light">
+                We combine feature-film depth of field and premium lighting to ensure corporate and social works look highly polished.
+              </p>
+            </div>
+          </div>
+
+          <!-- Point 2 -->
+          <div class="flex space-x-4">
+            <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-arrows-spin"></i></span>
+            <div>
+              <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">End-to-End Production</h3>
+              <p class="text-xs text-slate-400 leading-relaxed font-light">
+                No outsourcing. We control design, scripting, casting, location clearance, sound syncing, color palettes, and formats.
+              </p>
+            </div>
+          </div>
+
+          <!-- Point 3 -->
+          <div class="flex space-x-4">
+            <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-helicopter"></i></span>
+            <div>
+              <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Experienced Crew & Tech</h3>
+              <p class="text-xs text-slate-400 leading-relaxed font-light">
+                Our technicians carry advanced stabilization gimbals, multi-channel sound gears, drone systems, and 4K cine units.
+              </p>
+            </div>
+          </div>
+
+          <!-- Point 4 -->
+          <div class="flex space-x-4">
+            <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-server"></i></span>
+            <div>
+              <h3 class="text-base font-bold text-white mb-2 uppercase tracking-wide">Pan-Industry Experience</h3>
+              <p class="text-xs text-slate-400 leading-relaxed font-light">
+                A rich portfolio covering state ministries, heavy fabrication plants, global healthcare providers, and consumer startups.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="section-divider">
+      <div class="section-divider-diamond"></div>
+    </div>
+  </div>
+
+  <!-- 7. CONTACT SECTION -->
+  <section id="contact" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      
+      <!-- Contact Info & Map -->
+      <div class="lg:col-span-6 flex flex-col justify-between" data-aos="fade-right">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">Get In Touch</span>
+          <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-white mt-3 mb-6 uppercase">
+            Start Your Project
+          </h2>
+          <div class="h-1 w-20 bg-gold mb-8 rounded"></div>
+          <p class="text-slate-400 text-sm font-light mb-8 max-w-lg">
+            Have an upcoming project or need a quote? Contact our Mumbai office via call, message, or by filling out the form.
+          </p>
+
+          <div class="space-y-6">
+            <!-- Address -->
+            <div class="flex items-start space-x-4">
+              <span class="text-gold text-lg mt-1"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Office Address</h4>
+                <p class="text-xs text-slate-400 font-light leading-relaxed mt-1">
+                  37, Shatrughna Building, 5th Floor, Room No. 504,<br>
+                  Mangalwadi, JSS Road, Girgaon, Mumbai – 400004,<br>
+                  Maharashtra, India
+                </p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start space-x-4">
+              <span class="text-gold text-lg mt-1"><i class="fa-solid fa-clock"></i></span>
+              <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Working Hours</h4>
+                <p class="text-xs text-slate-400 font-light mt-1">
+                  Monday to Saturday: 11:00 AM – 7:00 PM<br>
+                  <span class="text-gold/80 font-medium">Sunday: Closed</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Phones -->
+            <div class="flex items-start space-x-4">
+              <span class="text-gold text-lg mt-1"><i class="fa-solid fa-phone-volume"></i></span>
+              <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Call or WhatsApp</h4>
+                <div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mt-1 text-xs text-slate-400">
+                  <span class="flex items-center space-x-1.5">
+                    <i class="fa-solid fa-phone text-[10px]"></i>
+                    <a href="tel:+919987525260" class="hover:text-gold transition-colors duration-300 font-medium">+91 99875 25260</a>
+                    <span class="text-slate-600">|</span>
+                    <a href="https://wa.me/919987525260" target="_blank" rel="noopener" class="text-emerald-500 hover:text-emerald-400"><i class="fa-brands fa-whatsapp text-sm"></i> Chat</a>
+                  </span>
+                  <span class="flex items-center space-x-1.5">
+                    <i class="fa-solid fa-phone text-[10px]"></i>
+                    <a href="tel:+918657561060" class="hover:text-gold transition-colors duration-300 font-medium">+91 86575 61060</a>
+                    <span class="text-slate-600">|</span>
+                    <a href="https://wa.me/918657561060" target="_blank" rel="noopener" class="text-emerald-500 hover:text-emerald-400"><i class="fa-brands fa-whatsapp text-sm"></i> Chat</a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Iframe Placeholder -->
+        <div class="mt-8 rounded-xl overflow-hidden border border-slate-800/80 h-64 relative">
+          <!-- We embed a styled map centered around Girgaon, Mumbai -->
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.7126131495914!2d72.8190772760635!3d18.944033382235948!2m3!1f0!2f0!3f0!3m2!1i1020!2i768!4f13.1!3m3!1m2!1s0x3be7ce1c5fffffff%3A0xe543ebae73f9fde6!2sGirgaon%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1711200000000!5m2!1sen!2sin" 
+            class="w-full h-full border-0 grayscale invert opacity-70 contrast-125" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade" 
+            title="Tikvah Ark Productions Mumbai Location Map">
+          </iframe>
+          <div class="absolute bottom-3 left-3 bg-slate-950/90 backdrop-blur-md border border-gold/30 px-3 py-1 rounded text-[10px] text-slate-300 font-medium">
+            Girgaon, Mumbai - 400004
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="lg:col-span-6" data-aos="fade-left">
+        <div class="glass-panel p-8 rounded-2xl border border-slate-800/80 h-full flex flex-col justify-between">
+          <div>
+            <h3 class="font-cinzel text-xl font-bold tracking-wide uppercase mb-6 text-white">Send A Message</h3>
+            
+            <form id="contact-form" class="space-y-6">
+              
+              <div>
+                <label for="form-name" class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Your Name *</label>
+                <input 
+                  type="text" 
+                  id="form-name" 
+                  name="name" 
+                  placeholder="Enter full name" 
+                  required 
+                  class="w-full form-input px-4 py-3 text-base rounded-lg"
+                >
+              </div>
+
+              <div>
+                <label for="form-contact" class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Phone / Email *</label>
+                <input 
+                  type="text" 
+                  id="form-contact" 
+                  name="contact" 
+                  placeholder="Enter email or contact number" 
+                  required 
+                  class="w-full form-input px-4 py-3 text-base rounded-lg"
+                >
+              </div>
+
+              <div>
+                <label for="form-message" class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Project Brief / Message *</label>
+                <textarea 
+                  id="form-message" 
+                  name="message" 
+                  rows="5" 
+                  placeholder="Describe your video requirements, target duration, and deadline..." 
+                  required 
+                  class="w-full form-input px-4 py-3 text-base rounded-lg resize-none"
+                ></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button 
+                  type="submit" 
+                  class="w-full py-4 text-xs tracking-widest btn-gold uppercase flex items-center justify-center font-bold"
+                >
+                  <i class="fa-regular fa-paper-plane mr-2 text-sm"></i>
+                  Send Project Inquiry
+                </button>
+              </div>
+              
+            </form>
+          </div>
+
+          <p class="text-[10px] text-slate-500 font-medium text-center mt-6">
+            We typically respond to web inquiries within 1 working day.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Success Notification Toast -->
+  <div id="success-toast" class="fixed bottom-10 left-10 z-50 hidden toast-success">
+    <div class="glass-panel border-gold bg-slate-950/95 border-l-4 border-l-gold py-4 px-6 rounded-lg shadow-2xl flex items-center space-x-4">
+      <div class="text-emerald-500 text-xl"><i class="fa-solid fa-circle-check"></i></div>
+      <div>
+        <h5 class="text-sm font-bold text-white uppercase tracking-wider">Inquiry Received</h5>
+        <p class="text-xs text-slate-400 mt-0.5">Thank you! Our crew will connect with you soon.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. FOOTER -->
+  <footer class="bg-cinematicNavyDark border-t border-slate-900 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
+        
+        <!-- Left Side Info -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center space-x-3">
+            <!-- LOGO PLACEHOLDER -->
+            <div class="flex items-center space-x-2 border border-dashed border-gold px-3 py-1.5 rounded bg-gold/5 text-[10px] tracking-widest font-cinzel text-gold">
+              <i class="fa-solid fa-film text-xs"></i>
+              <span>[LOGO PLACEHOLDER]</span>
+            </div>
+            <div>
+              <span class="font-cinzel text-base font-bold tracking-wider text-white block">TIKVAH ARK</span>
+              <span class="text-[9px] uppercase tracking-widest text-slate-500 block leading-none">PRODUCTIONS</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 font-light leading-relaxed max-w-sm">
+            Cinematic storytelling for brands, businesses, institutions & organizations. End-to-end video and film execution in Mumbai, India.
+          </p>
+        </div>
+
+        <!-- Middle Quick Links -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-gold mb-4">Quick Links</h4>
+          <div class="grid grid-cols-2 gap-2 text-xs text-slate-400">
+            <a href="#home" class="hover:text-white transition-colors duration-300">Home</a>
+            <a href="#about" class="hover:text-white transition-colors duration-300">About Studio</a>
+            <a href="#services" class="hover:text-white transition-colors duration-300">Services</a>
+            <a href="#portfolio" class="hover:text-white transition-colors duration-300">Portfolio</a>
+            <a href="#contact" class="hover:text-white transition-colors duration-300">Contact Us</a>
+            <a href="https://wa.me/919987525260" class="text-gold/80 hover:text-gold transition-colors duration-300">Get Quote</a>
+          </div>
+        </div>
+
+        <!-- Right Social Icons -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-gold mb-4">Follow Our Cameras</h4>
+          
+          <!-- SOCIAL ICONS PLACEHOLDER -->
+          <div class="flex space-x-4">
+            <a href="#" aria-label="Instagram Profile" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-gold hover:bg-gold/5 transition-all duration-300">
+              <i class="fa-brands fa-instagram text-base"></i>
+            </a>
+            <a href="#" aria-label="YouTube Channel" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-gold hover:bg-gold/5 transition-all duration-300">
+              <i class="fa-brands fa-youtube text-base"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn Profile" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-gold hover:bg-gold/5 transition-all duration-300">
+              <i class="fa-brands fa-linkedin-in text-base"></i>
+            </a>
+          </div>
+          
+          <p class="text-[10px] text-slate-500 font-medium">
+            Designed for premium screens.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Bottom Line -->
+      <div class="border-t border-slate-900/80 pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500">
+        <p>© 2026 Tikvah Ark Productions. All rights reserved.</p>
+        <p class="mt-2 sm:mt-0 font-medium">Mumbai, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. FLOATING WHATSAPP BUTTON -->
+  <a 
+    href="https://wa.me/919987525260" 
+    target="_blank" 
+    rel="noopener" 
+    aria-label="Contact Tikvah Ark Productions on WhatsApp" 
+    class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gold hover:bg-gold-light text-slate-950 flex items-center justify-center text-xl sm:text-2xl z-50 transition-transform duration-300 hover:scale-110 active:scale-95 shadow-2xl whatsapp-pulse"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Custom Javascript -->
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  // Initialize Animate On Scroll (AOS)
+  if (typeof AOS !== 'undefined') {
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100,
+      easing: 'ease-out-cubic',
+    });
+  }
+
+  // Sticky Header Navigation & Glassmorphism Toggle
+  const header = document.querySelector('header');
+  const checkScroll = () => {
+    if (window.scrollY > 50) {
+      header.classList.add('nav-scrolled');
+    } else {
+      header.classList.remove('nav-scrolled');
+    }
+  };
+  window.addEventListener('scroll', checkScroll);
+  checkScroll(); // Check on init in case of refresh in-page
+
+  // Mobile Menu Navigation Drawer Toggle
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const mobileNav = document.getElementById('mobile-nav');
+  const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+  const toggleMobileMenu = () => {
+    const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+    mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+    
+    // Toggle classes
+    mobileNav.classList.toggle('translate-x-0');
+    mobileNav.classList.toggle('translate-x-full');
+    
+    // Animate hamburger icon
+    const burgerLines = mobileMenuBtn.querySelectorAll('span');
+    if (!isExpanded) {
+      burgerLines[0].classList.add('rotate-45', 'translate-y-2');
+      burgerLines[1].classList.add('opacity-0');
+      burgerLines[2].classList.add('-rotate-45', '-translate-y-2');
+      document.body.style.overflow = 'hidden'; // Stop scrolling behind menu
+    } else {
+      burgerLines[0].classList.remove('rotate-45', 'translate-y-2');
+      burgerLines[1].classList.remove('opacity-0');
+      burgerLines[2].classList.remove('-rotate-45', '-translate-y-2');
+      document.body.style.overflow = ''; // Resume scrolling
+    }
+  };
+
+  mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+  // Close mobile menu when a link is clicked
+  mobileNavLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (!mobileNav.classList.contains('translate-x-full')) {
+        toggleMobileMenu();
+      }
+    });
+  });
+
+  // Spotlight Mouse-Move Grid Glow Effect for Service Cards
+  const cards = document.querySelectorAll('.service-card');
+  cards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      card.style.setProperty('--mouse-x', `${x}px`);
+      card.style.setProperty('--mouse-y', `${y}px`);
+    });
+  });
+
+  // Active Link Highlighting using IntersectionObserver
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const navObserverOptions = {
+    root: null,
+    rootMargin: '-30% 0px -60% 0px', // Trigger when section occupies the middle of screen
+    threshold: 0
+  };
+
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(link => {
+          if (link.getAttribute('href') === `#${id}`) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+    });
+  }, navObserverOptions);
+
+  sections.forEach(section => navObserver.observe(section));
+
+  // Form Submission Simulation with Loading State and Success Toast
+  const contactForm = document.getElementById('contact-form');
+  const toast = document.getElementById('success-toast');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('form-name').value.trim();
+      const contact = document.getElementById('form-contact').value.trim();
+      const message = document.getElementById('form-message').value.trim();
+
+      if (!name || !contact || !message) {
+        alert('Please fill out all fields.');
+        return;
+      }
+
+      // Simulate sending state on the submit button
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerHTML;
+      
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `
+        <span class="inline-block animate-spin rounded-full h-4 w-4 border-2 border-slate-900 border-t-transparent mr-2 align-middle"></span>
+        Sending message...
+      `;
+
+      setTimeout(() => {
+        // Reset button
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnText;
+
+        // Reset form inputs
+        contactForm.reset();
+
+        // Show elegant success notification toast
+        if (toast) {
+          toast.classList.remove('hidden');
+          setTimeout(() => toast.classList.add('show'), 50); // Small delay for CSS transition
+          
+          // Hide toast after 5 seconds
+          setTimeout(() => {
+            toast.classList.remove('show');
+            setTimeout(() => toast.classList.add('hidden'), 400); // Wait for transition out
+          }, 5000);
+        }
+      }, 1800); // Simulated delay
+    });
+  }
+
+  // Testimonial / Showcase Slideshow (Simple Fade Switcher)
+  // Let's add basic tab filtering or thumbnail clicks for portfolio items later
+  const filterButtons = document.querySelectorAll('.portfolio-filter-btn');
+  const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Remove active from all buttons, add to current
+      filterButtons.forEach(b => b.classList.remove('active-filter'));
+      btn.classList.add('active-filter');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      portfolioItems.forEach(item => {
+        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+          item.classList.remove('hidden');
+          // Trigger animation
+          setTimeout(() => {
+            item.style.opacity = '1';
+            item.style.transform = 'scale(1)';
+          }, 50);
+        } else {
+          item.style.opacity = '0';
+          item.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            item.classList.add('hidden');
+          }, 300);
+        }
+      });
+    });
+  });
+
+  // Mobile Services Toggle to prevent scroll-fatigue
+  const toggleServicesBtn = document.getElementById('toggle-services-btn');
+  const serviceCards = document.querySelectorAll('.service-card');
+  
+  if (toggleServicesBtn && serviceCards.length > 6) {
+    let isExpanded = false;
+    
+    const updateServicesVisibility = () => {
+      if (window.innerWidth < 768) {
+        serviceCards.forEach((card, index) => {
+          if (index >= 6) {
+            if (isExpanded) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          }
+        });
+        toggleServicesBtn.textContent = isExpanded ? 'Show Less Services' : 'Show All Services';
+        toggleServicesBtn.parentElement.classList.remove('hidden');
+      } else {
+        // Desktop always shows all cards
+        serviceCards.forEach(card => card.classList.remove('hidden'));
+        toggleServicesBtn.parentElement.classList.add('hidden');
+      }
+    };
+
+    toggleServicesBtn.addEventListener('click', () => {
+      isExpanded = !isExpanded;
+      updateServicesVisibility();
+      
+      // If closing, scroll smoothly back to the top of the services section
+      if (!isExpanded) {
+        document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+
+    // Run on init and check on window resize
+    window.addEventListener('resize', updateServicesVisibility);
+    updateServicesVisibility();
+  }
+});
+
+</script>
+</body>
+</html>
